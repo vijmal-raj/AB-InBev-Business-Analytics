@@ -1,0 +1,319 @@
+Year,Quarter,Region,Metric,Value,Unit
+2025,Q1,North America,Volumes,19842.040999999997,Thousand hL
+2025,Q1,North America,Revenue,3363.6890000000003,USD Million
+2025,Q1,North America,Cost of sales,-1410.2469999999998,USD Million
+2025,Q1,North America,Gross profit,1953.4420000000005,USD Million
+2025,Q1,North America,SG&A,-1051.52,USD Million
+2025,Q1,North America,Other operating income/(expenses),13.816000000000003,USD Million
+2025,Q1,North America,Normalized EBIT,915.7380000000005,USD Million
+2025,Q1,North America,Normalized EBITDA,1086.6980000000008,USD Million
+2025,Q1,North America,Normalized EBITDA margin,32.3067322811354,Percentage
+2025,Q1,Middle Americas,Volumes,35080.76700000001,Thousand hL
+2025,Q1,Middle Americas,Revenue,3783.977999999998,USD Million
+2025,Q1,Middle Americas,Cost of sales,-1349.7799999999997,USD Million
+2025,Q1,Middle Americas,Gross profit,2434.197999999998,USD Million
+2025,Q1,Middle Americas,SG&A,-911.032,USD Million
+2025,Q1,Middle Americas,Other operating income/(expenses),11.519,USD Million
+2025,Q1,Middle Americas,Normalized EBIT,1534.684999999998,USD Million
+2025,Q1,Middle Americas,Normalized EBITDA,1857.807999999992,USD Million
+2025,Q1,Middle Americas,Normalized EBITDA margin,49.09669136554158,Percentage
+2025,Q1,South America,Volumes,40890.603,Thousand hL
+2025,Q1,South America,Revenue,2978.020999999995,USD Million
+2025,Q1,South America,Cost of sales,-1449.5709999999997,USD Million
+2025,Q1,South America,Gross profit,1528.4499999999955,USD Million
+2025,Q1,South America,SG&A,-849.4499999999998,USD Million
+2025,Q1,South America,Other operating income/(expenses),97.46699999999997,USD Million
+2025,Q1,South America,Normalized EBIT,776.4669999999957,USD Million
+2025,Q1,South America,Normalized EBITDA,1007.0389999999979,USD Million
+2025,Q1,South America,Normalized EBITDA margin,33.81571184353635,Percentage
+2025,Q1,EMEA,Volumes,20751.952,Thousand hL
+2025,Q1,EMEA,Revenue,1965.2770000000005,USD Million
+2025,Q1,EMEA,Cost of sales,-1027.9119999999998,USD Million
+2025,Q1,EMEA,Gross profit,937.3650000000007,USD Million
+2025,Q1,EMEA,SG&A,-606.9090000000001,USD Million
+2025,Q1,EMEA,Other operating income/(expenses),44.41499999999999,USD Million
+2025,Q1,EMEA,Normalized EBIT,374.87100000000055,USD Million
+2025,Q1,EMEA,Normalized EBITDA,623.920000000003,USD Million
+2025,Q1,EMEA,Normalized EBITDA margin,31.747178641993106,Percentage
+2025,Q1,Asia Pacific,Volumes,19648.479999999996,Thousand hL
+2025,Q1,Asia Pacific,Revenue,1450.4219999999987,USD Million
+2025,Q1,Asia Pacific,Cost of sales,-684.553,USD Million
+2025,Q1,Asia Pacific,Gross profit,765.8689999999987,USD Million
+2025,Q1,Asia Pacific,SG&A,-420.26599999999996,USD Million
+2025,Q1,Asia Pacific,Other operating income/(expenses),23.891999999999992,USD Million
+2025,Q1,Asia Pacific,Normalized EBIT,369.4949999999987,USD Million
+2025,Q1,Asia Pacific,Normalized EBITDA,522.8979999999983,USD Million
+2025,Q1,Asia Pacific,Normalized EBITDA margin,36.05143882263223,Percentage
+2025,Q1,Global Export and Holding Companies,Volumes,54.247,Thousand hL
+2025,Q1,Global Export and Holding Companies,Revenue,86.37800000000001,USD Million
+2025,Q1,Global Export and Holding Companies,Cost of sales,-122.34399999999927,USD Million
+2025,Q1,Global Export and Holding Companies,Gross profit,-35.965999999999255,USD Million
+2025,Q1,Global Export and Holding Companies,SG&A,-348.55299999999994,USD Million
+2025,Q1,Global Export and Holding Companies,Other operating income/(expenses),0.527999999999991,USD Million
+2025,Q1,Global Export and Holding Companies,Normalized EBIT,-383.99099999999925,USD Million
+2025,Q1,Global Export and Holding Companies,Normalized EBITDA,-243.58699999999945,USD Million
+2025,Q2,North America,Volumes,22376.436999999998,Thousand hL
+2025,Q2,North America,Revenue,3844.0949999999993,USD Million
+2025,Q2,North America,Cost of sales,-1536.614,USD Million
+2025,Q2,North America,Gross profit,2307.4809999999993,USD Million
+2025,Q2,North America,SG&A,-1122.4630000000002,USD Million
+2025,Q2,North America,Other operating income/(expenses),9.58199999999999,USD Million
+2025,Q2,North America,Normalized EBIT,1194.599999999999,USD Million
+2025,Q2,North America,Normalized EBITDA,1371.904999999996,USD Million
+2025,Q2,North America,Normalized EBITDA margin,35.68863412584747,Percentage
+2025,Q2,Middle Americas,Volumes,38822.03499999999,Thousand hL
+2025,Q2,Middle Americas,Revenue,4340.111999999999,USD Million
+2025,Q2,Middle Americas,Cost of sales,-1516.285000000003,USD Million
+2025,Q2,Middle Americas,Gross profit,2823.826999999996,USD Million
+2025,Q2,Middle Americas,SG&A,-987.3039999999996,USD Million
+2025,Q2,Middle Americas,Other operating income/(expenses),2.8539999999999903,USD Million
+2025,Q2,Middle Americas,Normalized EBIT,1839.3769999999965,USD Million
+2025,Q2,Middle Americas,Normalized EBITDA,2149.3779999999924,USD Million
+2025,Q2,Middle Americas,Normalized EBITDA margin,49.523560682304804,Percentage
+2025,Q2,South America,Volumes,34198.76100000001,Thousand hL
+2025,Q2,South America,Revenue,2529.029000000004,USD Million
+2025,Q2,South America,Cost of sales,-1314.0700000000008,USD Million
+2025,Q2,South America,Gross profit,1214.9590000000032,USD Million
+2025,Q2,South America,SG&A,-862.5159999999996,USD Million
+2025,Q2,South America,Other operating income/(expenses),103.96799999999998,USD Million
+2025,Q2,South America,Normalized EBIT,456.4110000000036,USD Million
+2025,Q2,South America,Normalized EBITDA,692.0010000000009,USD Million
+2025,Q2,South America,Normalized EBITDA margin,27.36231968870265,Percentage
+2025,Q2,EMEA,Volumes,24172.151999999987,Thousand hL
+2025,Q2,EMEA,Revenue,2488.743000000001,USD Million
+2025,Q2,EMEA,Cost of sales,-1251.7430000000004,USD Million
+2025,Q2,EMEA,Gross profit,1237.0000000000005,USD Million
+2025,Q2,EMEA,SG&A,-763.6909999999996,USD Million
+2025,Q2,EMEA,Other operating income/(expenses),56.16800000000004,USD Million
+2025,Q2,EMEA,Normalized EBIT,529.4770000000009,USD Million
+2025,Q2,EMEA,Normalized EBITDA,799.9300000000039,USD Million
+2025,Q2,EMEA,Normalized EBITDA margin,32.141928676444444,Percentage
+2025,Q2,Asia Pacific,Volumes,23716.03300000001,Thousand hL
+2025,Q2,Asia Pacific,Revenue,1657.6069999999977,USD Million
+2025,Q2,Asia Pacific,Cost of sales,-771.4539999999985,USD Million
+2025,Q2,Asia Pacific,Gross profit,886.1529999999992,USD Million
+2025,Q2,Asia Pacific,SG&A,-520.4820000000002,USD Million
+2025,Q2,Asia Pacific,Other operating income/(expenses),16.923000000000012,USD Million
+2025,Q2,Asia Pacific,Normalized EBIT,382.593999999999,USD Million
+2025,Q2,Asia Pacific,Normalized EBITDA,533.3149999999989,USD Million
+2025,Q2,Asia Pacific,Normalized EBITDA margin,32.173790289254306,Percentage
+2025,Q2,Global Export and Holding Companies,Volumes,61.947,Thousand hL
+2025,Q2,Global Export and Holding Companies,Revenue,144.263,USD Million
+2025,Q2,Global Export and Holding Companies,Cost of sales,-167.55699999999933,USD Million
+2025,Q2,Global Export and Holding Companies,Gross profit,-23.29399999999933,USD Million
+2025,Q2,Global Export and Holding Companies,SG&A,-367.55,USD Million
+2025,Q2,Global Export and Holding Companies,Other operating income/(expenses),1.780000000000176,USD Million
+2025,Q2,Global Export and Holding Companies,Normalized EBIT,-389.06399999999917,USD Million
+2025,Q2,Global Export and Holding Companies,Normalized EBITDA,-245.47699999999944,USD Million
+2025,Q3,North America,Volumes,21896.218000000008,Thousand hL
+2025,Q3,North America,Revenue,3764.786,USD Million
+2025,Q3,North America,Cost of sales,-1500.2970000000005,USD Million
+2025,Q3,North America,Gross profit,2264.4889999999996,USD Million
+2025,Q3,North America,SG&A,-1121.2100000000003,USD Million
+2025,Q3,North America,Other operating income/(expenses),2.620000000000001,USD Million
+2025,Q3,North America,Normalized EBIT,1145.8989999999992,USD Million
+2025,Q3,North America,Normalized EBITDA,1322.8409999999963,USD Million
+2025,Q3,North America,Normalized EBITDA margin,35.13721629861555,Percentage
+2025,Q3,Middle Americas,Volumes,36914.878,Thousand hL
+2025,Q3,Middle Americas,Revenue,4324.711999999997,USD Million
+2025,Q3,Middle Americas,Cost of sales,-1527.2849999999976,USD Million
+2025,Q3,Middle Americas,Gross profit,2797.426999999999,USD Million
+2025,Q3,Middle Americas,SG&A,-960.1349999999993,USD Million
+2025,Q3,Middle Americas,Other operating income/(expenses),0.737000000000009,USD Million
+2025,Q3,Middle Americas,Normalized EBIT,1838.029,USD Million
+2025,Q3,Middle Americas,Normalized EBITDA,2170.112000000003,USD Million
+2025,Q3,Middle Americas,Normalized EBITDA margin,50.17934142204161,Percentage
+2025,Q3,South America,Volumes,36922.01499999991,Thousand hL
+2025,Q3,South America,Revenue,2801.536000000002,USD Million
+2025,Q3,South America,Cost of sales,-1412.6979999999994,USD Million
+2025,Q3,South America,Gross profit,1388.8380000000025,USD Million
+2025,Q3,South America,SG&A,-840.9210000000004,USD Million
+2025,Q3,South America,Other operating income/(expenses),100.09000000000003,USD Million
+2025,Q3,South America,Normalized EBIT,648.0070000000021,USD Million
+2025,Q3,South America,Normalized EBITDA,881.3929999999993,USD Million
+2025,Q3,South America,Normalized EBITDA margin,31.46106278841317,Percentage
+2025,Q3,EMEA,Volumes,24149.24800000001,Thousand hL
+2025,Q3,EMEA,Revenue,2523.7040000000025,USD Million
+2025,Q3,EMEA,Cost of sales,-1243.5920000000006,USD Million
+2025,Q3,EMEA,Gross profit,1280.112000000002,USD Million
+2025,Q3,EMEA,SG&A,-760.1850000000002,USD Million
+2025,Q3,EMEA,Other operating income/(expenses),58.58999999999999,USD Million
+2025,Q3,EMEA,Normalized EBIT,578.5170000000018,USD Million
+2025,Q3,EMEA,Normalized EBITDA,858.964000000001,USD Million
+2025,Q3,EMEA,Normalized EBITDA margin,34.035845725172216,Percentage
+2025,Q3,Asia Pacific,Volumes,22300.849999999977,Thousand hL
+2025,Q3,Asia Pacific,Revenue,1532.7120000000018,USD Million
+2025,Q3,Asia Pacific,Cost of sales,-718.2740000000024,USD Million
+2025,Q3,Asia Pacific,Gross profit,814.4379999999994,USD Million
+2025,Q3,Asia Pacific,SG&A,-546.0369999999995,USD Million
+2025,Q3,Asia Pacific,Other operating income/(expenses),32.07699999999999,USD Million
+2025,Q3,Asia Pacific,Normalized EBIT,300.47799999999995,USD Million
+2025,Q3,Asia Pacific,Normalized EBITDA,451.91300000000456,USD Million
+2025,Q3,Asia Pacific,Normalized EBITDA margin,29.484534602717538,Percentage
+2025,Q3,Global Export and Holding Companies,Volumes,135.64499999999998,Thousand hL
+2025,Q3,Global Export and Holding Companies,Revenue,185.34300000000002,USD Million
+2025,Q3,Global Export and Holding Companies,Cost of sales,-193.64100000000195,USD Million
+2025,Q3,Global Export and Holding Companies,Gross profit,-8.298000000001934,USD Million
+2025,Q3,Global Export and Holding Companies,SG&A,-306.60100000000045,USD Million
+2025,Q3,Global Export and Holding Companies,Other operating income/(expenses),8.469999999999773,USD Million
+2025,Q3,Global Export and Holding Companies,Normalized EBIT,-306.4290000000026,USD Million
+2025,Q3,Global Export and Holding Companies,Normalized EBITDA,-90.91500000000127,USD Million
+2026,Q1,North America,Volumes,19130.523999999998,Thousand hL
+2026,Q1,North America,Revenue,3385.0959999999986,USD Million
+2026,Q1,North America,Cost of sales,-1355.887,USD Million
+2026,Q1,North America,Gross profit,2029.2089999999987,USD Million
+2026,Q1,North America,SG&A,-1095.4599999999998,USD Million
+2026,Q1,North America,Other operating income/(expenses),2.384999999999998,USD Million
+2026,Q1,North America,Normalized EBIT,936.1339999999989,USD Million
+2026,Q1,North America,Normalized EBITDA,1096.8629999999973,USD Million
+2026,Q1,North America,Normalized EBITDA margin,32.40271472360009,Percentage
+2026,Q1,Middle Americas,Volumes,35984.717000000004,Thousand hL
+2026,Q1,Middle Americas,Revenue,4504.741999999998,USD Million
+2026,Q1,Middle Americas,Cost of sales,-1561.6480000000008,USD Million
+2026,Q1,Middle Americas,Gross profit,2943.0939999999973,USD Million
+2026,Q1,Middle Americas,SG&A,-1081.0089999999989,USD Million
+2026,Q1,Middle Americas,Other operating income/(expenses),6.477000000000006,USD Million
+2026,Q1,Middle Americas,Normalized EBIT,1868.5619999999985,USD Million
+2026,Q1,Middle Americas,Normalized EBITDA,2206.3409999999944,USD Million
+2026,Q1,Middle Americas,Normalized EBITDA margin,48.978187874022424,Percentage
+2026,Q1,South America,Volumes,40764.946,Thousand hL
+2026,Q1,South America,Revenue,3440.2329999999943,USD Million
+2026,Q1,South America,Cost of sales,-1656.5779999999995,USD Million
+2026,Q1,South America,Gross profit,1783.6549999999947,USD Million
+2026,Q1,South America,SG&A,-956.9219999999998,USD Million
+2026,Q1,South America,Other operating income/(expenses),108.40400000000002,USD Million
+2026,Q1,South America,Normalized EBIT,935.1369999999949,USD Million
+2026,Q1,South America,Normalized EBITDA,1189.6249999999955,USD Million
+2026,Q1,South America,Normalized EBITDA margin,34.57977991606956,Percentage
+2026,Q1,EMEA,Volumes,20930.766,Thousand hL
+2026,Q1,EMEA,Revenue,2273.818,USD Million
+2026,Q1,EMEA,Cost of sales,-1152.8989999999994,USD Million
+2026,Q1,EMEA,Gross profit,1120.9190000000006,USD Million
+2026,Q1,EMEA,SG&A,-739.4490000000001,USD Million
+2026,Q1,EMEA,Other operating income/(expenses),34.806,USD Million
+2026,Q1,EMEA,Normalized EBIT,416.27600000000047,USD Million
+2026,Q1,EMEA,Normalized EBITDA,703.203000000001,USD Million
+2026,Q1,EMEA,Normalized EBITDA margin,30.9260899509108,Percentage
+2026,Q1,Asia Pacific,Volumes,19547.686000000005,Thousand hL
+2026,Q1,Asia Pacific,Revenue,1473.5840000000003,USD Million
+2026,Q1,Asia Pacific,Cost of sales,-690.906,USD Million
+2026,Q1,Asia Pacific,Gross profit,782.6780000000003,USD Million
+2026,Q1,Asia Pacific,SG&A,-454.58299999999997,USD Million
+2026,Q1,Asia Pacific,Other operating income/(expenses),17.862999999999996,USD Million
+2026,Q1,Asia Pacific,Normalized EBIT,345.95800000000037,USD Million
+2026,Q1,Asia Pacific,Normalized EBITDA,496.72100000000074,USD Million
+2026,Q1,Asia Pacific,Normalized EBITDA margin,33.70836002562464,Percentage
+2026,Q1,Global Export and Holding Companies,Volumes,50.45,Thousand hL
+2026,Q1,Global Export and Holding Companies,Revenue,189.34299999999993,USD Million
+2026,Q1,Global Export and Holding Companies,Cost of sales,-202.33800000000082,USD Million
+2026,Q1,Global Export and Holding Companies,Gross profit,-12.995000000000886,USD Million
+2026,Q1,Global Export and Holding Companies,SG&A,-415.53,USD Million
+2026,Q1,Global Export and Holding Companies,Other operating income/(expenses),-0.33900000000002356,USD Million
+2026,Q1,Global Export and Holding Companies,Normalized EBIT,-428.8640000000009,USD Million
+2026,Q1,Global Export and Holding Companies,Normalized EBITDA,-255.81199999999978,USD Million
+2026,Q2,North America,Volumes,22430.49900000001,Thousand hL
+2026,Q2,North America,Revenue,4039.3749999999945,USD Million
+2026,Q2,North America,Cost of sales,-1576.532,USD Million
+2026,Q2,North America,Gross profit,2462.8429999999944,USD Million
+2026,Q2,North America,SG&A,-1232.0689999999995,USD Million
+2026,Q2,North America,Other operating income/(expenses),15.766000000000002,USD Million
+2026,Q2,North America,Normalized EBIT,1246.539999999995,USD Million
+2026,Q2,North America,Normalized EBITDA,1408.0119999999918,USD Million
+2026,Q2,North America,Normalized EBITDA margin,34.85717468667786,Percentage
+2026,Q2,Middle Americas,Volumes,39994.486999999994,Thousand hL
+2026,Q2,Middle Americas,Revenue,5090.6109999999935,USD Million
+2026,Q2,Middle Americas,Cost of sales,-1696.9810000000004,USD Million
+2026,Q2,Middle Americas,Gross profit,3393.629999999993,USD Million
+2026,Q2,Middle Americas,SG&A,-1160.2349999999994,USD Million
+2026,Q2,Middle Americas,Other operating income/(expenses),-13.532999999999994,USD Million
+2026,Q2,Middle Americas,Normalized EBIT,2219.8619999999933,USD Million
+2026,Q2,Middle Americas,Normalized EBITDA,2560.2959999999935,USD Million
+2026,Q2,Middle Americas,Normalized EBITDA margin,50.29447349247461,Percentage
+2026,Q2,South America,Volumes,34665.19199999999,Thousand hL
+2026,Q2,South America,Revenue,2961.4370000000004,USD Million
+2026,Q2,South America,Cost of sales,-1462.7180000000044,USD Million
+2026,Q2,South America,Gross profit,1498.718999999996,USD Million
+2026,Q2,South America,SG&A,-1011.5489999999995,USD Million
+2026,Q2,South America,Other operating income/(expenses),146.13200000000003,USD Million
+2026,Q2,South America,Normalized EBIT,633.3019999999965,USD Million
+2026,Q2,South America,Normalized EBITDA,886.1289999999913,USD Million
+2026,Q2,South America,Normalized EBITDA margin,29.92226409003437,Percentage
+2026,Q2,EMEA,Volumes,24238.623000000007,Thousand hL
+2026,Q2,EMEA,Revenue,2677.313999999999,USD Million
+2026,Q2,EMEA,Cost of sales,-1320.509000000001,USD Million
+2026,Q2,EMEA,Gross profit,1356.804999999998,USD Million
+2026,Q2,EMEA,SG&A,-841.3129999999993,USD Million
+2026,Q2,EMEA,Other operating income/(expenses),38.59199999999994,USD Million
+2026,Q2,EMEA,Normalized EBIT,554.0839999999986,USD Million
+2026,Q2,EMEA,Normalized EBITDA,843.2189999999998,USD Million
+2026,Q2,EMEA,Normalized EBITDA margin,31.494960994489258,Percentage
+2026,Q2,Asia Pacific,Volumes,22585.95299999999,Thousand hL
+2026,Q2,Asia Pacific,Revenue,1648.1830000000018,USD Million
+2026,Q2,Asia Pacific,Cost of sales,-749.7659999999992,USD Million
+2026,Q2,Asia Pacific,Gross profit,898.4170000000026,USD Million
+2026,Q2,Asia Pacific,SG&A,-560.8339999999996,USD Million
+2026,Q2,Asia Pacific,Other operating income/(expenses),9.427999999999997,USD Million
+2026,Q2,Asia Pacific,Normalized EBIT,347.01100000000304,USD Million
+2026,Q2,Asia Pacific,Normalized EBITDA,493.1870000000003,USD Million
+2026,Q2,Asia Pacific,Normalized EBITDA margin,29.923072862661478,Percentage
+2026,Q2,Global Export and Holding Companies,Volumes,88.652,Thousand hL
+2026,Q2,Global Export and Holding Companies,Revenue,243.53600000000003,USD Million
+2026,Q2,Global Export and Holding Companies,Cost of sales,-275.10399999999925,USD Million
+2026,Q2,Global Export and Holding Companies,Gross profit,-31.567999999999216,USD Million
+2026,Q2,Global Export and Holding Companies,SG&A,-368.53799999999995,USD Million
+2026,Q2,Global Export and Holding Companies,Other operating income/(expenses),3.281999999999678,USD Million
+2026,Q2,Global Export and Holding Companies,Normalized EBIT,-396.8239999999995,USD Million
+2026,Q2,Global Export and Holding Companies,Normalized EBITDA,-252.36599999999908,USD Million
+2026,Q3,North America,Volumes,21519.769999999997,Thousand hL
+2026,Q3,North America,Revenue,3801.009000000012,USD Million
+2026,Q3,North America,Cost of sales,-1539.7440000000006,USD Million
+2026,Q3,North America,Gross profit,2261.2650000000112,USD Million
+2026,Q3,North America,SG&A,-1149.9890000000007,USD Million
+2026,Q3,North America,Other operating income/(expenses),5.8069999999999915,USD Million
+2026,Q3,North America,Normalized EBIT,1117.0830000000105,USD Million
+2026,Q3,North America,Normalized EBITDA,1295.9910000000054,USD Million
+2026,Q3,North America,Normalized EBITDA margin,34.095972937712105,Percentage
+2026,Q3,Middle Americas,Volumes,38966.75199999998,Thousand hL
+2026,Q3,Middle Americas,Revenue,5231.643000000024,USD Million
+2026,Q3,Middle Americas,Cost of sales,-1777.1640000000002,USD Million
+2026,Q3,Middle Americas,Gross profit,3454.4790000000235,USD Million
+2026,Q3,Middle Americas,SG&A,-1158.1550000000007,USD Million
+2026,Q3,Middle Americas,Other operating income/(expenses),2.234999999999993,USD Million
+2026,Q3,Middle Americas,Normalized EBIT,2298.559000000023,USD Million
+2026,Q3,Middle Americas,Normalized EBITDA,2644.3380000000043,USD Million
+2026,Q3,Middle Americas,Normalized EBITDA margin,50.54507733039109,Percentage
+2026,Q3,South America,Volumes,37212.79400000001,Thousand hL
+2026,Q3,South America,Revenue,3179.516999999996,USD Million
+2026,Q3,South America,Cost of sales,-1607.9550000000017,USD Million
+2026,Q3,South America,Gross profit,1571.5619999999944,USD Million
+2026,Q3,South America,SG&A,-951.4730000000003,USD Million
+2026,Q3,South America,Other operating income/(expenses),131.20499999999993,USD Million
+2026,Q3,South America,Normalized EBIT,751.2939999999941,USD Million
+2026,Q3,South America,Normalized EBITDA,1025.429000000001,USD Million
+2026,Q3,South America,Normalized EBITDA margin,32.25109348369586,Percentage
+2026,Q3,EMEA,Volumes,24680.231000000003,Thousand hL
+2026,Q3,EMEA,Revenue,2659.974999999996,USD Million
+2026,Q3,EMEA,Cost of sales,-1328.792999999998,USD Million
+2026,Q3,EMEA,Gross profit,1331.1819999999977,USD Million
+2026,Q3,EMEA,SG&A,-808.6960000000004,USD Million
+2026,Q3,EMEA,Other operating income/(expenses),49.83400000000001,USD Million
+2026,Q3,EMEA,Normalized EBIT,572.3199999999974,USD Million
+2026,Q3,EMEA,Normalized EBITDA,865.6429999999993,USD Million
+2026,Q3,EMEA,Normalized EBITDA margin,32.54327578266716,Percentage
+2026,Q3,Asia Pacific,Volumes,19821.482999999993,Thousand hL
+2026,Q3,Asia Pacific,Revenue,1412.4939999999992,USD Million
+2026,Q3,Asia Pacific,Cost of sales,-697.0310000000004,USD Million
+2026,Q3,Asia Pacific,Gross profit,715.4629999999988,USD Million
+2026,Q3,Asia Pacific,SG&A,-543.9780000000001,USD Million
+2026,Q3,Asia Pacific,Other operating income/(expenses),20.622999999999994,USD Million
+2026,Q3,Asia Pacific,Normalized EBIT,192.10799999999875,USD Million
+2026,Q3,Asia Pacific,Normalized EBITDA,339.33100000000445,USD Million
+2026,Q3,Asia Pacific,Normalized EBITDA margin,24.02353567519612,Percentage
+2026,Q3,Global Export and Holding Companies,Volumes,112.018,Thousand hL
+2026,Q3,Global Export and Holding Companies,Revenue,227.363,USD Million
+2026,Q3,Global Export and Holding Companies,Cost of sales,-259.108000000001,USD Million
+2026,Q3,Global Export and Holding Companies,Gross profit,-31.745000000001028,USD Million
+2026,Q3,Global Export and Holding Companies,SG&A,-366.8569999999995,USD Million
+2026,Q3,Global Export and Holding Companies,Other operating income/(expenses),5.44900000000116,USD Million
+2026,Q3,Global Export and Holding Companies,Normalized EBIT,-393.1529999999994,USD Million
+2026,Q3,Global Export and Holding Companies,Normalized EBITDA,-213.93100000000322,USD Million
